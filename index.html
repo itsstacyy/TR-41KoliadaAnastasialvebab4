@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛАБ. РОБ. №4: Тест JavaScript (Масиви)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="quiz-header">
+        <div class="header-info">Група: --- | ПІБ: ---</div>
+        <h1>ТЕМА: РОБОТА З МАСИВАМИ: МЕТОДИ ТА ІТЕРАЦІЇ</h1>
+    </header>
+
+    <main>
+        <section id="start-screen">
+            <h2> Початок Тесту</h2>
+            <form id="start-form">
+                <div class="form-group">
+                    <label for="student-name">Ваше ПІБ:</label>
+                    <input type="text" id="student-name" required placeholder="Іванов Іван">
+                </div>
+                <div class="form-group">
+                    <label for="student-group">Ваша Група:</label>
+                    <input type="text" id="student-group" required placeholder="КН-201">
+                </div>
+                <div class="form-group">
+                    <label for="quiz-level">Оберіть рівень складності (3 рівні)</label>
+                    <select id="quiz-level">
+                        <option value="beginner">Початковий</option>
+                        <option value="intermediate">Середній</option>
+                        <option value="advanced">Складний</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-start">Розпочати Тест</button>
+            </form>
+        </section>
+
+        <section id="quiz-container" style="display: none;">
+            <form id="quiz-form">
+                <div id="questions-list">
+                    </div>
+                <button type="submit" class="btn-submit">Завершити та Перевірити</button>
+            </form>
+        </section>
+
+        <section id="results-screen" style="display: none;">
+            <h2> Ваші Результати</h2>
+            <div id="final-score"></div>
+            <button class="btn-restart" onclick="window.location.reload()">Спробувати Ще Раз</button>
+            <h3>Історія попередніх результатів (localStorage) </h3>
+            <ul id="history-list"></ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Інтерактивний Тест JavaScript / Лабораторна робота №4</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

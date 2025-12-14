@@ -1,0 +1,230 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+header {
+    background-color: #d993ff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 5px 0 0 0;
+    font-size: 1.8em;
+}
+
+header .header-info {
+    font-size: 0.9em;
+    opacity: 0.9;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+textarea {
+    min-height: 120px;
+    font-family: monospace;
+    font-size: 0.9em;
+    background-color: #f9f9f9;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+/* Стилі для питань */
+.question-item {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 5px solid #d993ff;
+    background-color: #f9f9ff;
+    border-radius: 4px;
+}
+
+.question-item p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Стилі для Drag & Drop */
+.dnd-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.dnd-list {
+    min-width: 45%;
+    min-height: 120px;
+    border: 2px dashed #ccc;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #fff;
+}
+
+.dnd-source {
+    border-color: #007bff;
+}
+
+.dnd-targets {
+    border-color: #28a745;
+}
+
+.dnd-item {
+    background-color: #ffe0b2;
+    border: 1px solid #ffcc80;
+    padding: 8px;
+    margin: 5px 0;
+    cursor: grab;
+    border-radius: 3px;
+    text-align: center;
+    transition: all 0.2s; /* Для плавного переміщення */
+}
+
+/* ОНОВЛЕНІ СТИЛІ ДЛЯ ЦІЛІ ПЕРЕТЯГУВАННЯ */
+.dnd-drop-target {
+    background-color: #eee;
+    padding: 8px;
+    margin: 5px 0;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    min-height: 50px; /* Збільшимо висоту для тексту визначення */
+    line-height: normal; 
+    text-align: center; 
+    color: #333; 
+    display: flex; 
+    flex-direction: column;
+    justify-content: center;
+    position: relative; /* Важливо для центрування перетягнутого елемента */
+    overflow: hidden; 
+}
+
+/* Стиль для тексту визначення */
+.dnd-definition-text {
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    transition: opacity 0.3s;
+}
+
+/* Приховуємо стандартний плейсхолдер [Перетягніть сюди] */
+.dnd-placeholder {
+    display: none; 
+}
+
+.dnd-list.drop-target, .dnd-list.dragover {
+    border-color: #dc3545;
+    background-color: #fff0f0;
+}
+
+/* 1. Якщо ціль містить перетягнутий елемент (.dnd-item): Приховуємо текст визначення */
+.dnd-drop-target:has(.dnd-item) .dnd-definition-text {
+    opacity: 0;
+    visibility: hidden; 
+}
+
+/* 2. Центруємо перетягнутий термін всередині цілі */
+.dnd-drop-target .dnd-item {
+    margin: 0; 
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); 
+    width: 90%; 
+    z-index: 10;
+}
+
+/* Стилі для коду */
+pre {
+    background-color: #e9ecef;
+    padding: 10px;
+    border-radius: 4px;
+    overflow-x: auto;
+}
+
+code {
+    font-family: monospace;
+    display: block;
+}
+
+.line-number {
+    color: #6c757d;
+    margin-right: 10px;
+}
+
+/* Стилі для результатів */
+#final-score {
+    font-size: 2em;
+    font-weight: bold;
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #e6f0ff;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+    margin-top: 30px;
+}
